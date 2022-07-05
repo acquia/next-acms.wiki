@@ -16,7 +16,7 @@ const CONTENT_TYPES = [
 
 export async function getStaticPaths(context): Promise<GetStaticPathsResult> {
   return {
-    paths: await getPathsFromContext(CONTENT_TYPES, context),
+    paths: await drupal.getStaticPathsFromContext(CONTENT_TYPES, context),
     fallback: 'blocking',
   };
 }
