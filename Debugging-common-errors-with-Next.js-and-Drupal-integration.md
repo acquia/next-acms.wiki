@@ -6,7 +6,9 @@ If you prefer to install Acquia CMS without the default content model, or you wa
 
 ## Incompatible web server setup or incorrect environment variables generated
 
-Ensure that you have configured environment variables correctly. Check if you are able to make a GET request to `[NEXT_PUBLIC_DRUPAL_BASE_URL]/jsonapi`. If you are not getting a valid response, the error is on the backend side. This could be either misconfigured Acquia CMS or misconfigured web server.
+Ensure that you have configured environment variables correctly. This can be tested by making a GET request to `[NEXT_PUBLIC_DRUPAL_BASE_URL]/jsonapi`. To get the most accurate results, it is recommended to make a request from the container where the Next.js app is hosted to make sure that network connection and authentication more closely resemble the Next.js app. This could be done with `curl -v [NEXT_PUBLIC_DRUPAL_BASE_URL]/jsonapi` for example.
+
+If you are not getting a valid response, the error is caused by the backend. This could be either misconfigured Acquia CMS or misconfigured web server.
 
 ### Known issues
 #### Laravel Valet
